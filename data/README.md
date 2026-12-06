@@ -21,7 +21,7 @@ Os arquivos correspondem à extração utilizada no desenvolvimento do MVP e sã
 
 Optei por preservar uma versão fixa da base, evitando que atualizações posteriores realizadas pela CVM alterem os resultados apresentados no trabalho.
 
-Os arquivos originais foram preservados sem alterações. A verificação de integridade por meio de hashes SHA-256 está prevista no notebook do projeto.
+Os arquivos originais foram preservados sem alterações. A integridade dos arquivos é verificada automaticamente por meio de hashes SHA-256 durante a execução do notebook, confirmando sua correspondência com os arquivos utilizados no desenvolvimento do MVP.
 
 ## Licença
 
