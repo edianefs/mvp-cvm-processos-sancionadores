@@ -8,7 +8,11 @@ O trabalho tem como finalidade analisar a estrutura, a cobertura temporal, a qua
 
 A proposta está relacionada à aplicação de Ciência de Dados nas atividades de compliance, controles internos, risco e monitoramento regulatório.
 
+
 **Versão atual:** 1.3 — Dezembro de 2026.
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/edianefs/mvp-cvm-processos-sancionadores/blob/main/notebooks/MVP_PAS_CVM_Revisao.ipynb)
+
 
 ## 2. Objetivos
 
@@ -72,7 +76,7 @@ Foram adotadas três decisões metodológicas principais:
 | Objetos ausentes | 1 (0,17%) |
 | Duplicatas exatas | 0 |
 | Datas inválidas | 0 |
-| Inconsistências temporais identificadas | 0 |
+| Registros com última movimentação anterior à data de abertura | 0 |
 | NUPs sem correspondência entre tabelas | 0 |
 | Mediana de registros de acusados por processo | 2 |
 | Máximo de registros por processo | 52 |
