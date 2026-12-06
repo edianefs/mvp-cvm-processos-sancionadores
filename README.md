@@ -97,15 +97,17 @@ As versões das bibliotecas utilizadas estão documentadas no arquivo [requireme
     mvp-cvm-processos-sancionadores/
     ├── data/
     │   ├── README.md
-    │   ├── processo_sancionador.zip
-    │   └── meta_processo_sancionador.zip
+    │   ├── meta_processo_sancionador.zip
+    │   └── processo_sancionador.zip
     ├── notebooks/
-    │   ├── MVP_PAS_CVM.ipynb
     │   └── MVP_PAS_CVM_Revisao.ipynb
+    ├── .gitignore
     ├── README.md
     └── requirements.txt
 
-O arquivo `MVP_PAS_CVM_Revisao.ipynb` corresponde à versão atual do trabalho, destinada à avaliação acadêmica.
+O arquivo `MVP_PAS_CVM_Revisao.ipynb` corresponde à versão 1.3 do MVP, destinada à avaliação acadêmica, e contempla todas as etapas de carregamento, análise exploratória, pré-processamento, validação dos dados e conclusões.
+
+O histórico de desenvolvimento do projeto é preservado por meio do controle de versões do GitHub.
 
 ## 9. Como executar o projeto
 
